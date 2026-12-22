@@ -64247,12 +64247,6 @@
     "path": "강원지역혁신플랫폼/8. COVID-19 세계 백신 접종 진행 상황 데이터",
     "files": [
       {
-        "name": "8. COVID-19 세계 백신 접종 진행 상황 데이터.zip",
-        "ext": ".zip",
-        "size_kb": 2417.0,
-        "rows": null
-      },
-      {
         "name": "8. COVID-19 세계 백신 접종 진행 상황.ipynb",
         "ext": ".ipynb",
         "size_kb": 906.8,
@@ -64298,21 +64292,9 @@
           "vaccine",
           "total_vaccinations"
         ]
-      },
-      {
-        "name": "수집결과.md",
-        "ext": ".md",
-        "size_kb": 1.7,
-        "rows": null
-      },
-      {
-        "name": "수집정보.json",
-        "ext": ".json",
-        "size_kb": 1.5,
-        "rows": null
       }
     ],
-    "size_kb": 22178.1,
+    "size_kb": 19757.9,
     "rows": 122135,
     "modified": "2026-10-27",
     "source": null,
